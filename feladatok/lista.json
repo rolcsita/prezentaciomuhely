@@ -6,5 +6,9 @@
   {
     "id": "karacsony",
     "file": "karacsony.json"
+  },
+  {
+    "id": "teli-sportok",
+    "file": "teli-sportok.json"
   }
 ]
