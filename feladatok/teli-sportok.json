@@ -1,0 +1,289 @@
+{
+  "id": "teli-sportok",
+  "title": "Téli sportok",
+  "storageKey": "prez-teli-sportok-v1",
+  "description": "Síelés, korcsolyázás, téli sporteszközök; a nehezebb szinten kétszínű színátmenetek.",
+  "minutes": 45,
+  "grade": 6,
+  "data": {
+    "easy": {
+      "title": "Téli sportok",
+      "slides": [
+        [
+          "Címdia",
+          "Címdia",
+          {
+            "Cím": "Téli sportok",
+            "Alcím": "Mozgás a havon és a jégen"
+          },
+          [
+            "A dia háttere legyen sötétkék!",
+            "Írd be a címet! Legyen 48 pontos, fehér, félkövér és középre igazított!",
+            "Írd be az alcímet! Legyen 28 pontos, fehér és középre igazított!",
+            "Az alcím alá illessz be egy sílécet ábrázoló képet! A kép magassága 6 cm legyen, az oldalarány megtartásával!",
+            "A jobb alsó sarokba írj egy szövegdobozba saját nevet és osztályt, 18 pontos fehér betűkkel!"
+          ],
+          [
+            "síléc"
+          ]
+        ],
+        [
+          "Síelés",
+          "Cím és tartalom",
+          {
+            "Cím": "Síelés",
+            "Szövegtörzs": "A síelők havon siklanak.\nA sílécek segítik a haladást.\nA síbotok az egyensúlyozást is segítik."
+          },
+          [
+            "A háttér legyen világoskék! Írd be a sötétkék címet!",
+            "A bal oldalon jelenítsd meg a szöveget 24 pontos, számozatlan felsorolásként!",
+            "Jobbra szúrj be egy síbotot ábrázoló képet! A kép magassága legfeljebb 8 cm legyen, az oldalarány megtartásával!",
+            "A kép szegélye legyen sötétkék, 3 pontos!"
+          ],
+          [
+            "síbot"
+          ]
+        ],
+        [
+          "Jégen és havon",
+          "Csak cím",
+          {
+            "Cím": "Jégen és havon",
+            "1. felirat": "Korcsolyázás",
+            "2. felirat": "Szánkózás",
+            "3. felirat": "Snowboardozás"
+          },
+          [
+            "A háttér legyen világosszürke! Írd be a sötétkék, középre igazított címet!",
+            "Helyezd egymás mellé a három képet! Magasságuk legfeljebb 5 cm, szélességük legfeljebb 8 cm legyen; az oldalarányokat tartsd meg!",
+            "A képek alá szúrj be egy-egy szövegdobozt a megfelelő felirattal! A feliratok legyenek 24 pontosak, félkövérek és középre igazítottak!"
+          ],
+          [
+            "korcsolya",
+            "szánkó",
+            "snowboard"
+          ]
+        ],
+        [
+          "Biztonság a hidegben",
+          "Cím és tartalom",
+          {
+            "Cím": "Biztonság a hidegben",
+            "Szövegtörzs": "Öltözz rétegesen!\nViselj kesztyűt!\nHasználj megfelelő védőfelszerelést!",
+            "Alakzat szövege": "Vigyázz magadra!"
+          },
+          [
+            "A háttér legyen világossárga! Írd be a sötétbarna címet!",
+            "A bal oldalon készíts 24 pontos felsorolást!",
+            "Jobbra illessz be egy sísisakot ábrázoló képet! A kép férjen el a szöveg mellett, torzítás nélkül!",
+            "A dia aljára szúrj be egy lekerekített téglalapot sötétkék kitöltéssel, körvonal nélkül! Írd bele a szöveget 24 pontos, fehér, félkövér betűkkel!"
+          ],
+          [
+            "sísisak"
+          ]
+        ],
+        [
+          "Befejezés",
+          "Csak cím",
+          {
+            "Cím": "Sportolj télen is!"
+          },
+          [
+            "A háttér legyen sötétkék!",
+            "Írd be a címet 48 pontos, fehér, félkövér, középre igazított betűkkel!",
+            "Szúrj be három különböző méretű ötágú csillagot a cím alá! Kitöltésük legyen világoskék, körvonaluk ne legyen!"
+          ],
+          []
+        ]
+      ],
+      "start": [
+        "Hozz létre egy új, üres prezentációt!",
+        "Használj Arial betűtípust! A diacímek legyenek 36 pontosak és félkövérek, ha nincs más utasítás!",
+        "Mentsd el a prezentációt Téli_sportok_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Téli_sportok_Nagy_Anna.pptx"
+      ],
+      "end": [
+        "Minden diára állíts be Elhalványulás áttűnést, 1 másodperces időtartammal!",
+        "A diák egérkattintásra váltsanak!",
+        "Indítsd el a diavetítést az első diától! Ellenőrizd a szövegek olvashatóságát és az objektumok elhelyezését, majd mentsd el!",
+        "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
+      ]
+    },
+    "hard": {
+      "title": "A téli sportok világa",
+      "slides": [
+        [
+          "Címdia",
+          "Címdia",
+          {
+            "Cím": "A téli sportok világa",
+            "Alcím": "Havas lejtők és jeges pályák",
+            "Előadói jegyzet": "A téli sportok között havas és jeges pályán űzhető sportágakat is találunk."
+          },
+          [
+            "A háttér legyen függőleges, lineáris színátmenet: felül sötétkék, alul középkék! Pontosan két színátmeneti végpontot használj (0% és 100%)!",
+            "Írd be a címet! Legyen 48 pontos, fehér, félkövér és középre igazított!",
+            "Írd be az alcímet! Legyen 28 pontos, fehér, dőlt és középre igazított!",
+            "Az alcím alá illessz be egy sílécet ábrázoló képet! A magassága legfeljebb 6 cm legyen, az oldalarány megtartásával!",
+            "A dia aljára írj szövegdobozban saját nevet és osztályt, 18 pontos fehér betűkkel! A címdián ne jelenjen meg diaszám!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "síléc"
+          ]
+        ],
+        [
+          "Síelés",
+          "Cím és tartalom",
+          {
+            "Cím": "Síelés",
+            "Szövegtörzs": "A síelők havon siklanak.\nA lesiklás lejtős pályán történik.\nA sífutás hosszabb havas útvonalakon is végezhető."
+          },
+          [
+            "A háttér legyen vízszintes, lineáris színátmenet: balra fehér, jobbra világoskék! Csak két színátmeneti végpont legyen!",
+            "Írd be a címet a diaminta szerinti formázással!",
+            "A szöveg legyen 24 pontos, számozatlan felsorolás! A bekezdések után állíts be 6 pontos térközt!",
+            "A szöveg mellé jobbra illessz be egy síbotot ábrázoló képet, legfeljebb 8 cm magassággal, az oldalarány megtartásával!",
+            "A kép kapjon 2 pontos sötétkék szegélyt és külső árnyékot!"
+          ],
+          [
+            "síbot"
+          ]
+        ],
+        [
+          "Sporteszközök",
+          "Csak cím",
+          {
+            "Cím": "Téli sporteszközök",
+            "1. felirat": "Korcsolya",
+            "2. felirat": "Szánkó",
+            "3. felirat": "Snowboard"
+          },
+          [
+            "A háttér legyen függőleges, lineáris színátmenet: felül fehér, alul világosszürke! Csak két színátmeneti végpont legyen!",
+            "Írd be a címet a diaminta szerint!",
+            "Készíts három lekerekített téglalapot! Mindegyik 8 cm széles és 8 cm magas legyen, fehér kitöltéssel és sötétkék körvonallal!",
+            "Mindegyik téglalapra helyezz egy képet, legfeljebb 5 cm magas és 7 cm széles méretben, az oldalarányok megtartásával!",
+            "A képek alá külön szövegdobozokban helyezd el a feliratokat 22 pontos, félkövér, középre igazított betűkkel!",
+            "Csoportosítsd külön-külön az alakzatokat a hozzájuk tartozó képpel és felirattal! Igazítsd a három csoportot felülre, és oszd el őket egyenletesen vízszintesen!"
+          ],
+          [
+            "korcsolya",
+            "szánkó",
+            "snowboard"
+          ]
+        ],
+        [
+          "Jégkorong",
+          "Cím és tartalom",
+          {
+            "Cím": "Jégkorong",
+            "Szövegtörzs": "A játékosok korcsolyával mozognak a jégen.\nÜtővel továbbítják a korongot.\nA cél az ellenfél kapujába juttatni a korongot.",
+            "Előadói jegyzet": "A jégkorong csapatsport. A játékosok védőfelszerelést viselnek."
+          },
+          [
+            "A háttér legyen átlós, lineáris színátmenet fehérből világoskékbe, pontosan két színátmeneti végponttal!",
+            "Írd be a címet a diaminta szerint!",
+            "A bal oldalra készíts 24 pontos felsorolást!",
+            "A jobb oldalra illessz be egy jégkorongütőt ábrázoló képet, legfeljebb 8 cm magassággal, torzítás nélkül!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "jégkorongütő"
+          ]
+        ],
+        [
+          "Befejezés",
+          "Címdia",
+          {
+            "Cím": "Sportolj télen is!",
+            "Alcím": "Köszönöm a figyelmet!"
+          },
+          [
+            "A háttér legyen függőleges, lineáris színátmenet: felül sötétlila, alul sötétkék! Csak két színátmeneti végpont legyen!",
+            "Írd be a címet 48 pontos, fehér, félkövér és középre igazított betűkkel!",
+            "Írd be az alcímet 28 pontos, fehér, középre igazított betűkkel!",
+            "Szúrj be három különböző méretű, világoskék ötágú csillagot körvonal nélkül! Ne takarják a szöveget vagy a diaszámot!"
+          ],
+          []
+        ]
+      ],
+      "start": [
+        "Hozz létre egy szélesvásznú (16:9) prezentációt!",
+        "Diaminta nézetben állítsd be a címeket Georgia, 36 pontos, félkövér, sötétkék formátumra! A szövegtörzs Arial, 24 pontos legyen!",
+        "A diaminta aljára helyezz el egy keskeny, világoskék téglalapot úgy, hogy a diaszám helyét ne takarja!",
+        "Lépj ki a Diaminta nézetből! Kapcsold be a diaszámozást, a címdián ne jelenjen meg diaszám!",
+        "Mentsd el a prezentációt Téli_sportok_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Téli_sportok_Nagy_Anna.pptx"
+      ],
+      "end": [
+        "Minden diára állíts be Elhalványulás áttűnést, 1 másodperces időtartammal, egérkattintásra!",
+        "Ellenőrizd, hogy minden háttér lineáris színátmenetből áll-e, pontosan két színátmeneti végponttal! Ellenőrizd a diaszámokat és az előadói jegyzeteket is!",
+        "Indítsd el a diavetítést az első diától! Ellenőrizd a szövegek olvashatóságát és az objektumok elhelyezését, majd mentsd el!",
+        "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
+      ]
+    }
+  },
+  "placement": {
+    "easy": [
+      {
+        "Cím": 1,
+        "Alcím": 2,
+        "images": 3
+      },
+      {
+        "Cím": 0,
+        "Szövegtörzs": 1,
+        "images": 2
+      },
+      {
+        "Cím": 0,
+        "images": 1,
+        "1. felirat": 2,
+        "2. felirat": 2,
+        "3. felirat": 2
+      },
+      {
+        "Cím": 0,
+        "Szövegtörzs": 1,
+        "images": 2,
+        "Alakzat szövege": 3
+      },
+      {
+        "Cím": 1
+      }
+    ],
+    "hard": [
+      {
+        "Cím": 1,
+        "Alcím": 2,
+        "images": 3,
+        "Előadói jegyzet": 5
+      },
+      {
+        "Cím": 1,
+        "Szövegtörzs": 2,
+        "images": 3
+      },
+      {
+        "Cím": 1,
+        "images": 3,
+        "1. felirat": 4,
+        "2. felirat": 4,
+        "3. felirat": 4
+      },
+      {
+        "Cím": 1,
+        "Szövegtörzs": 2,
+        "images": 3,
+        "Előadói jegyzet": 4
+      },
+      {
+        "Cím": 1,
+        "Alcím": 2
+      }
+    ]
+  },
+  "notes": {
+    "easy": "Arial betűtípus; a diacímek 36 pontosak és félkövérek, ha nincs más utasítás. A képek oldalarányát mindig tartsd meg!",
+    "hard": "A diaminta alapján: Georgia, 36 pontos, félkövér, sötétkék címek; Arial, 24 pontos szövegtörzs. Minden dia háttere lineáris színátmenet, pontosan két végponttal: 0% és 100%. A többi végpontot töröld! Diaszám minden dián, a címdia kivételével. Az egyedi formázási utasítások elsőbbséget élveznek."
+  }
+}
