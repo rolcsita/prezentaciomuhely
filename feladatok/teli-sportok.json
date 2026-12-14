@@ -215,7 +215,7 @@
         "Mentsd el a prezentációt Téli_sportok_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Téli_sportok_Nagy_Anna.pptx"
       ],
       "end": [
-        "Minden diára állíts be Elhalványulás áttűnést, 1 másodperces időtartammal, egérkattintásra!",
+        "Minden diára állíts be Tolás áttűnést! A Továbbítás beállításainál kapcsold ki az egérkattintásra történő váltást, és állítsd be az automatikus továbbítást 3 másodperc (00:03,00) után! Kattints a Mindegyikre gombra, hogy minden dián azonos legyen a beállítás!",
         "Ellenőrizd, hogy minden háttér lineáris színátmenetből áll-e, pontosan két színátmeneti végponttal! Ellenőrizd a diaszámokat és az előadói jegyzeteket is!",
         "Indítsd el a diavetítést az első diától! Ellenőrizd a szövegek olvashatóságát és az objektumok elhelyezését, majd mentsd el!",
         "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
