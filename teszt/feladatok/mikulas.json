@@ -1,0 +1,338 @@
+{
+  "id": "mikulas",
+  "title": "Mikulás",
+  "storageKey": "prez-mikulas-v2",
+  "description": "Szövegformázás, képek, alakzatok és áttűnések",
+  "minutes": 45,
+  "grade": 6,
+  "data": {
+    "easy": {
+      "title": "Mikulásvárás",
+      "slides": [
+        [
+          "Címdia",
+          "Címdia",
+          {
+            "Cím": "Mikulásvárás",
+            "Alcím": "December 6."
+          },
+          [
+            "A háttér legyen sötétpiros!",
+            "A cím legyen 48 pontos, fehér, félkövér, középre igazított!",
+            "Az alcím legyen 28 pontos, fehér, középre igazított!",
+            "Az alcím alá illessz be egy Mikulás-sapkát; szélessége 10 cm legyen, az oldalarány megtartásával!",
+            "A jobb alsó sarokba írj szövegdobozban nevet!"
+          ],
+          [
+            "Mikulás-sapka"
+          ]
+        ],
+        [
+          "A Mikulás érkezése",
+          "Cím és tartalom",
+          {
+            "Cím": "A Mikulás érkezése",
+            "Szövegtörzs": "A Mikulás december 6-án érkezik.\nA gyerekek előző este kitisztítják a csizmájukat.\nA csizmákat az ablakba helyezik.\nReggelre ajándékok kerülnek a csizmákba."
+          },
+          [
+            "A háttér legyen világoskék, a cím sötétkék!",
+            "A szövegtörzs legyen 24 pontos, felsorolással!",
+            "A felsorolás a bal oldalra kerüljön!",
+            "A jobb oldalra illessz be egy csizmát!",
+            "A kép szegélye legyen 3 pontos, sötétkék!"
+          ],
+          [
+            "csizma"
+          ]
+        ],
+        [
+          "A Mikulás csomagja",
+          "Csak cím",
+          {
+            "Cím": "A Mikulás csomagja",
+            "1. felirat": "Csokoládé",
+            "2. felirat": "Mandarin",
+            "3. felirat": "Mogyoró"
+          },
+          [
+            "A háttér legyen világossárga, a cím barna és középre igazított!",
+            "Illeszd be a három képet egymás mellé!",
+            "Mindhárom kép magassága 6 cm legyen, az oldalarányokat tartsd meg!",
+            "A képek alá készíts külön szövegdobozokat!",
+            "A feliratok legyenek 24 pontosak, félkövérek és középre igazítottak!"
+          ],
+          [
+            "csokoládé",
+            "mandarin",
+            "mogyoró"
+          ]
+        ],
+        [
+          "A Mikulás ruhája",
+          "Cím és tartalom",
+          {
+            "Cím": "A Mikulás ruhája",
+            "Bevezető": "A Mikulás jellegzetes ruhadarabjai:",
+            "Felsorolás": "Piros sapka\nPiros kabát\nFekete csizma\nFekete öv",
+            "Alakzat szövege": "Téli viselet"
+          },
+          [
+            "A háttér legyen világosszürke, a cím sötétpiros!",
+            "A bevezető legyen 26 pontos és félkövér, a felsorolás 24 pontos!",
+            "Szúrj be egy lekerekített téglalapot, piros kitöltéssel és fekete körvonallal!",
+            "Az alakzat szövege legyen fehér, 24 pontos és félkövér!",
+            "A jobb oldalra illessz be egy piros kabátot!"
+          ],
+          [
+            "piros kabát"
+          ]
+        ],
+        [
+          "Befejezés",
+          "Csak cím",
+          {
+            "Cím": "Boldog Mikulás-napot!"
+          },
+          [
+            "A háttér legyen sötétpiros!",
+            "A cím legyen 48 pontos, fehér, félkövér és középre igazított!",
+            "A cím alá illessz be egy ajándékdobozt!",
+            "Szúrj be négy aranysárga csillagot körvonal nélkül, egyet-egyet a négy sarokba!"
+          ],
+          [
+            "ajándékdoboz"
+          ]
+        ]
+      ],
+      "start": [
+        "Hozz létre egy új, üres prezentációt!",
+        "Használj Arial betűtípust; a diacímek legyenek 36 pontosak, félkövérek, ha nincs más utasítás!",
+        "Mentsd el a prezentációt Mikulás_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Mikulás_Nagy_Anna.pptx"
+      ],
+      "end": [
+        "Minden diára állíts be Elhalványulás áttűnést, 1 másodperces időtartammal!",
+        "A diák egérkattintásra váltsanak!",
+        "Indítsd el a diavetítést az első diától, ellenőrizd és mentsd el!",
+        "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
+      ]
+    },
+    "hard": {
+      "title": "A Mikulás világa",
+      "slides": [
+        [
+          "Címdia",
+          "Címdia",
+          {
+            "Cím": "A Mikulás világa",
+            "Alcím": "Hagyományok és érdekességek",
+            "Előadói jegyzet": "A bemutatóban a Mikuláshoz kapcsolódó hagyományokat és jelképeket ismerhetjük meg."
+          },
+          [
+            "Állíts be függőleges, sötétpirosból világospirosba tartó színátmenetet!",
+            "A cím legyen 48 pontos, fehér, félkövér és középre igazított!",
+            "Az alcím legyen 28 pontos, fehér, dőlt és középre igazított!",
+            "Az alcím alá illessz be egy Mikulás-sapkát, 7 cm magassággal, az oldalarány megtartásával!",
+            "A dia aljára írj szövegdobozban nevet és osztályt!",
+            "A címdián ne legyen diaszám!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "Mikulás-sapka"
+          ]
+        ],
+        [
+          "A Mikulás története",
+          "Cím és tartalom",
+          {
+            "Cím": "A Mikulás története",
+            "Szövegtörzs": "A Mikulás alakja Szent Miklós püspökhöz kapcsolódik.\nSzent Miklós a 4. században élt.\nSegítette a szegényeket és a rászorulókat.\nEmléknapja december 6.",
+            "Előadói jegyzet": "Szent Miklós jótetteiről számos legenda maradt fenn. Ezekből alakult ki a Mikuláshoz kötődő ajándékozás hagyománya."
+          },
+          [
+            "A háttér legyen világos krémszínű!",
+            "A szöveg legyen számozatlan felsorolás, a bekezdések után 6 pontos térközzel!",
+            "A szöveget helyezd balra, a templom képét jobbra!",
+            "A kép szélessége 10 cm, szegélye 3 pontos sötétpiros legyen, külső árnyékkal!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "templom"
+          ]
+        ],
+        [
+          "Mi kerül a csizmába?",
+          "Csak cím",
+          {
+            "Cím": "Mi kerül a csizmába?",
+            "1. felirat": "Csokoládé",
+            "2. felirat": "Mandarin",
+            "3. felirat": "Mogyoró"
+          },
+          [
+            "A háttér legyen fehérből világossárgába tartó színátmenet!",
+            "Készíts három 8 cm széles, 10 cm magas lekerekített téglalapot, krémszínű kitöltéssel és sötétpiros körvonallal!",
+            "Mindegyikre helyezz megfelelő képet és alá feliratot!",
+            "A feliratok legyenek 24 pontosak, félkövérek és középre igazítottak!",
+            "Csoportosítsd az egyes alakzatokat a hozzájuk tartozó képpel és felirattal!",
+            "A három csoportot igazítsd egymáshoz és oszd el egyenletesen vízszintesen!"
+          ],
+          [
+            "csokoládé",
+            "mandarin",
+            "mogyoró"
+          ]
+        ],
+        [
+          "A Mikulás színei",
+          "Csak cím",
+          {
+            "Cím": "A Mikulás színei",
+            "1. felirat": "Piros – A Mikulás ruhája",
+            "2. felirat": "Fehér – Hó és szakáll",
+            "3. felirat": "Fekete – Csizma és öv",
+            "4. felirat": "Arany – Ünnepi díszek"
+          },
+          [
+            "A háttér legyen világosszürke!",
+            "Helyezz el négy 3 × 3 cm-es négyzetet egymás alatt, piros, fehér, fekete és aranysárga kitöltéssel!",
+            "A körvonal legyen szürke, 1,5 pontos!",
+            "Minden négyzet mellé helyezz 24 pontos feliratot, a szín nevét félkövérrel emeld ki!",
+            "A négyzeteket igazítsd balra és oszd el egyenletesen függőlegesen!"
+          ],
+          []
+        ],
+        [
+          "Mikulásvárás lépésről lépésre",
+          "Csak cím",
+          {
+            "Cím": "Mikulásvárás lépésről lépésre",
+            "1. alakzat": "Csizmatisztítás",
+            "2. alakzat": "A csizma kihelyezése",
+            "3. alakzat": "Ajándékok érkezése",
+            "4. alakzat": "A csomag kibontása",
+            "Előadói jegyzet": "A gyerekek december 5-én este készítik ki a csizmájukat, és másnap reggel találják meg benne az ajándékokat."
+          },
+          [
+            "A háttér legyen világoskék!",
+            "Készíts négy 6 × 3 cm-es lekerekített téglalapot egy sorban, sötétkék kitöltéssel!",
+            "A szövegek legyenek 20 pontosak, fehérek, félkövérek!",
+            "A lépések közé helyezz három piros, körvonal nélküli jobbra mutató nyilat!",
+            "Az alakzatok alá illeszd be a két képet!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "csizma",
+            "ajándékdoboz"
+          ]
+        ],
+        [
+          "Befejezés",
+          "Címdia",
+          {
+            "Cím": "Boldog Mikulás-napot!",
+            "Alcím": "Köszönöm a figyelmet!"
+          },
+          [
+            "Állíts be sötétkékből világoskékbe tartó színátmenetet!",
+            "A cím legyen 48 pontos, fehér, félkövér, középre igazított!",
+            "Az alcím legyen 28 pontos, fehér, középre igazított!",
+            "Szúrj be öt különböző méretű aranysárga csillagot körvonal nélkül, a szöveget ne takarják!"
+          ],
+          []
+        ]
+      ],
+      "start": [
+        "Hozz létre egy szélesvásznú (16:9) prezentációt!",
+        "Diaminta nézetben állítsd be a címeket Georgia, 36 pontos, félkövér, sötétpiros formátumra!",
+        "A szövegtörzs Arial, 24 pontos legyen!",
+        "A diaminta aljára helyezz egy keskeny sötétpiros téglalapot teljes szélességben!",
+        "A jobb felső sarokba helyezz egy kis aranysárga csillagot!",
+        "Lépj ki a Diaminta nézetből, kapcsold be a diaszámozást! A címdián és a záró dián ne legyen diaszám!",
+        "Mentsd el a prezentációt Mikulás_világa_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Mikulás_világa_Nagy_Anna.pptx"
+      ],
+      "end": [
+        "Az első és utolsó diára Elhalványulás, a többire Eltolás áttűnést állíts be!",
+        "Az áttűnések 1 másodpercesek legyenek, kattintásra váltsanak!",
+        "Ellenőrizd a diaszámokat és jegyzeteket, indítsd el a vetítést és mentsd el!",
+        "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
+      ]
+    }
+  },
+  "placement": {
+    "easy": [
+      {
+        "Cím": 1,
+        "Alcím": 2,
+        "images": 3
+      },
+      {
+        "Cím": 0,
+        "Szövegtörzs": 1,
+        "images": 3
+      },
+      {
+        "Cím": 0,
+        "1. felirat": 4,
+        "2. felirat": 4,
+        "3. felirat": 4,
+        "images": 1
+      },
+      {
+        "Cím": 0,
+        "Bevezető": 1,
+        "Felsorolás": 1,
+        "Alakzat szövege": 3,
+        "images": 4
+      },
+      {
+        "Cím": 1,
+        "images": 2
+      }
+    ],
+    "hard": [
+      {
+        "Cím": 1,
+        "Alcím": 2,
+        "Előadói jegyzet": 6,
+        "images": 3
+      },
+      {
+        "Cím": -1,
+        "Szövegtörzs": 1,
+        "Előadói jegyzet": 4,
+        "images": 2
+      },
+      {
+        "Cím": -1,
+        "1. felirat": 2,
+        "2. felirat": 2,
+        "3. felirat": 2,
+        "images": 2
+      },
+      {
+        "Cím": -1,
+        "1. felirat": 3,
+        "2. felirat": 3,
+        "3. felirat": 3,
+        "4. felirat": 3
+      },
+      {
+        "Cím": -1,
+        "1. alakzat": 2,
+        "2. alakzat": 2,
+        "3. alakzat": 2,
+        "4. alakzat": 2,
+        "Előadói jegyzet": 5,
+        "images": 4
+      },
+      {
+        "Cím": 1,
+        "Alcím": 2
+      }
+    ]
+  },
+  "notes": {
+    "easy": "Arial betűtípus; a diacímek 36 pontosak és félkövérek, ha nincs más utasítás.",
+    "hard": "A diaminta alapján: Georgia, 36 pontos, félkövér, sötétpiros címek; Arial, 24 pontos szövegtörzs. Az eltérő utasítások elsőbbséget élveznek. Diaszám a címdia és a záró dia kivételével."
+  }
+}
