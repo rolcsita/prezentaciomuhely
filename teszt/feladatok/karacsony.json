@@ -1,0 +1,344 @@
+{
+  "id": "karacsony",
+  "title": "Karácsony",
+  "storageKey": "prez-karacsony-v1",
+  "description": "Ünnepi hagyományok, díszek és finomságok",
+  "minutes": 45,
+  "grade": 6,
+  "data": {
+    "easy": {
+      "title": "Karácsonyi készülődés",
+      "slides": [
+        [
+          "Címdia",
+          "Címdia",
+          {
+            "Cím": "Karácsonyi készülődés",
+            "Alcím": "December 24–26."
+          },
+          [
+            "A háttér legyen sötétzöld!",
+            "A cím legyen 48 pontos, fehér, félkövér, középre igazított!",
+            "Az alcím legyen 28 pontos, aranysárga és középre igazított!",
+            "Az alcím alá illessz be egy karácsonyfát ábrázoló képet! Magassága 8 cm legyen, az oldalarány megtartásával!",
+            "A jobb alsó sarokba írj szövegdobozban nevet, fehér, 20 pontos betűkkel!"
+          ],
+          [
+            "karácsonyfa"
+          ]
+        ],
+        [
+          "Advent",
+          "Cím és tartalom",
+          {
+            "Cím": "Advent",
+            "Szövegtörzs": "Advent a karácsony előtti várakozás időszaka.\nAz adventi koszorún négy gyertya van.\nVasárnaponként újabb gyertyát gyújtunk."
+          },
+          [
+            "A háttér legyen világossárga, a cím sötétzöld!",
+            "A szöveg legyen 24 pontos, számozatlan felsorolás!",
+            "A felsorolás a bal oldalra kerüljön!",
+            "A jobb oldalra illessz be egy adventi koszorút! Szélessége 10 cm legyen!",
+            "A kép körvonala legyen 3 pontos, sötétzöld!"
+          ],
+          [
+            "adventi koszorú"
+          ]
+        ],
+        [
+          "Karácsonyi díszek",
+          "Csak cím",
+          {
+            "Cím": "Karácsonyi díszek",
+            "1. felirat": "Gömbdísz",
+            "2. felirat": "Csillag",
+            "3. felirat": "Csengő"
+          },
+          [
+            "A háttér legyen világoskék, a cím sötétkék és középre igazított!",
+            "Keress három képet, és helyezd őket egymás mellé!",
+            "Mindhárom kép magassága legyen 6 cm, az oldalarányokat tartsd meg!",
+            "A képek alá szúrj be egy-egy szövegdobozt, a megfelelő felirattal!",
+            "A feliratok legyenek 24 pontosak, félkövérek és középre igazítottak!"
+          ],
+          [
+            "karácsonyi gömbdísz",
+            "karácsonyi csillagdísz",
+            "karácsonyi csengő"
+          ]
+        ],
+        [
+          "Ünnepi finomságok",
+          "Cím és tartalom",
+          {
+            "Cím": "Ünnepi finomságok",
+            "Bevezető": "Karácsonykor gyakran kerül az asztalra:",
+            "Felsorolás": "Mézeskalács\nBejgli\nSzaloncukor",
+            "Alakzat szövege": "Jó étvágyat!"
+          },
+          [
+            "A háttér legyen világos krémszínű, a cím barna!",
+            "A bevezető legyen 26 pontos és félkövér!",
+            "A felsorolás legyen 24 pontos!",
+            "A jobb oldalra illessz be egy mézeskalácsot ábrázoló képet!",
+            "A dia aljára szúrj be egy lekerekített téglalapot, barna kitöltéssel, körvonal nélkül!",
+            "Az alakzat szövege legyen fehér, 24 pontos és félkövér!"
+          ],
+          [
+            "mézeskalács"
+          ]
+        ],
+        [
+          "Befejezés",
+          "Csak cím",
+          {
+            "Cím": "Boldog karácsonyt!"
+          },
+          [
+            "A háttér legyen sötétkék!",
+            "A cím legyen 48 pontos, fehér, félkövér és középre igazított!",
+            "A cím alá illessz be egy karácsonyi ajándékdobozt!",
+            "Szúrj be négy aranysárga csillagot körvonal nélkül, egyet-egyet a négy sarokba!"
+          ],
+          [
+            "karácsonyi ajándékdoboz"
+          ]
+        ]
+      ],
+      "start": [
+        "Hozz létre egy új, üres prezentációt!",
+        "Használj Arial betűtípust; a diacímek legyenek 36 pontosak, félkövérek, ha nincs más utasítás!",
+        "Mentsd el a prezentációt Karácsony_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Karácsony_Nagy_Anna.pptx"
+      ],
+      "end": [
+        "Minden diára állíts be Elhalványulás áttűnést, 1 másodperces időtartammal!",
+        "A diák egérkattintásra váltsanak!",
+        "Indítsd el a diavetítést az első diától, ellenőrizd és mentsd el!",
+        "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
+      ]
+    },
+    "hard": {
+      "title": "A karácsony hangulata",
+      "slides": [
+        [
+          "Címdia",
+          "Címdia",
+          {
+            "Cím": "A karácsony hangulata",
+            "Alcím": "Hagyományok, díszek és finomságok",
+            "Előadói jegyzet": "A bemutató a karácsonyi készülődés néhány jellegzetes hagyományát és tárgyát mutatja be."
+          },
+          [
+            "Állíts be függőleges színátmenetet sötétzöldből középzöldbe!",
+            "A cím legyen 48 pontos, fehér, félkövér és középre igazított!",
+            "Az alcím legyen 28 pontos, fehér, dőlt és középre igazított!",
+            "Az alcím alá illessz be egy karácsonyfát, 7 cm magassággal!",
+            "A dia aljára írj szövegdobozban nevet és osztályt! A betűszín legyen fehér!",
+            "A címdián ne legyen diaszám!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "karácsonyfa"
+          ]
+        ],
+        [
+          "Advent",
+          "Cím és tartalom",
+          {
+            "Cím": "Adventi várakozás",
+            "Szövegtörzs": "Advent a karácsony előtti várakozás időszaka.\nAz adventi koszorún négy gyertya van.\nMinden adventi vasárnap újabb gyertyát gyújtunk.",
+            "Előadói jegyzet": "A gyertyák meggyújtása jelzi, hogy egyre közeledik a karácsony."
+          },
+          [
+            "Írd be a címet a diaminta szerinti formázással!",
+            "A háttér legyen világos krémszínű!",
+            "A szöveg legyen számozatlan felsorolás, a bekezdések után 6 pontos térközzel!",
+            "A szöveget helyezd balra, az adventi koszorú képét jobbra!",
+            "A kép szélessége 10 cm, szegélye 3 pontos sötétzöld legyen, külső árnyékkal!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "adventi koszorú"
+          ]
+        ],
+        [
+          "Karácsonyi díszek",
+          "Csak cím",
+          {
+            "Cím": "A karácsonyfa díszei",
+            "1. felirat": "Gömbdísz",
+            "2. felirat": "Csillag",
+            "3. felirat": "Csengő"
+          },
+          [
+            "Írd be a címet a diaminta szerint!",
+            "A háttér legyen fehérből világoskékbe tartó színátmenet!",
+            "Készíts három 8 cm széles, 10 cm magas lekerekített téglalapot, fehér kitöltéssel és sötétzöld körvonallal!",
+            "Mindegyik alakzatra helyezz megfelelő képet!",
+            "A képek alá szúrj be feliratokat, 24 pontos, félkövér, középre igazított szöveggel!",
+            "Csoportosítsd az egyes alakzatokat a hozzájuk tartozó képpel és felirattal!",
+            "A három csoportot igazítsd egymáshoz és oszd el egyenletesen vízszintesen!"
+          ],
+          [
+            "karácsonyi gömbdísz",
+            "karácsonyi csillagdísz",
+            "karácsonyi csengő"
+          ]
+        ],
+        [
+          "Ünnepi színek",
+          "Csak cím",
+          {
+            "Cím": "A karácsony színei",
+            "1. felirat": "Zöld – Fenyőfa",
+            "2. felirat": "Piros – Ünnepi szalag",
+            "3. felirat": "Arany – Csillagdísz",
+            "4. felirat": "Fehér – Hó"
+          },
+          [
+            "Írd be a címet a diaminta szerint!",
+            "A háttér legyen világosszürke!",
+            "Helyezz el négy 2,5 × 2,5 cm-es négyzetet egymás alatt, zöld, piros, aranysárga és fehér kitöltéssel!",
+            "A körvonal legyen szürke, 1,5 pontos!",
+            "Minden négyzet mellé helyezz 24 pontos feliratot, a szín nevét félkövérrel emeld ki!",
+            "A négyzeteket igazítsd balra és oszd el egyenletesen függőlegesen!"
+          ],
+          []
+        ],
+        [
+          "Mézeskalács készítése",
+          "Csak cím",
+          {
+            "Cím": "Mézeskalács készítése",
+            "1. alakzat": "Tészta gyúrása",
+            "2. alakzat": "Formák kiszúrása",
+            "3. alakzat": "Sütés",
+            "4. alakzat": "Díszítés",
+            "Előadói jegyzet": "A mézeskalácsot sütés után cukormázzal is díszíthetjük."
+          },
+          [
+            "Írd be a címet a diaminta szerint!",
+            "A háttér legyen világossárga!",
+            "Készíts négy 6 × 3 cm-es lekerekített téglalapot egy sorban, barna kitöltéssel!",
+            "Az alakzatok szövege legyen 20 pontos, fehér, félkövér és középre igazított!",
+            "A lépések közé helyezz három sötétzöld, körvonal nélküli jobbra mutató nyilat!",
+            "Az alakzatok alá illeszd be a két képet!",
+            "Illeszd be az előadói jegyzetet!"
+          ],
+          [
+            "mézeskalács kiszúró forma",
+            "díszített mézeskalács"
+          ]
+        ],
+        [
+          "Befejezés",
+          "Címdia",
+          {
+            "Cím": "Boldog karácsonyt!",
+            "Alcím": "Köszönöm a figyelmet!"
+          },
+          [
+            "Állíts be sötétkékből középkékbe tartó színátmenetet!",
+            "A cím legyen 48 pontos, fehér, félkövér, középre igazított!",
+            "Az alcím legyen 28 pontos, fehér, középre igazított!",
+            "Szúrj be öt különböző méretű aranysárga csillagot körvonal nélkül, a szöveget ne takarják!",
+            "A záró dián ne legyen diaszám!"
+          ],
+          []
+        ]
+      ],
+      "start": [
+        "Hozz létre egy szélesvásznú (16:9) prezentációt!",
+        "Diaminta nézetben állítsd be a címeket Georgia, 36 pontos, félkövér, sötétzöld formátumra!",
+        "A szövegtörzs Arial, 24 pontos legyen!",
+        "A diaminta aljára helyezz egy keskeny sötétzöld téglalapot teljes szélességben!",
+        "A jobb felső sarokba helyezz egy kis aranysárga csillagot!",
+        "Lépj ki a Diaminta nézetből, kapcsold be a diaszámozást! A címdián és a záró dián ne legyen diaszám!",
+        "Mentsd el a prezentációt Karácsony_világa_vezetéknév_keresztnév néven! A vezetéknév és a keresztnév helyére a saját nevedet írd. Például: Karácsony_világa_Nagy_Anna.pptx"
+      ],
+      "end": [
+        "Az első és utolsó diára Elhalványulás, a többire Eltolás áttűnést állíts be!",
+        "Az áttűnések 1 másodpercesek legyenek, kattintásra váltsanak!",
+        "Ellenőrizd a diaszámokat és jegyzeteket, indítsd el a vetítést és mentsd el!",
+        "A mentett PowerPoint-fájlt (.pptx) töltsd fel a digkult-bead oldalon az ehhez a feladathoz tartozó beadási helyre!"
+      ]
+    }
+  },
+  "placement": {
+    "easy": [
+      {
+        "Cím": 1,
+        "Alcím": 2,
+        "images": 3
+      },
+      {
+        "Cím": 0,
+        "Szövegtörzs": 1,
+        "images": 3
+      },
+      {
+        "Cím": 0,
+        "images": 1,
+        "1. felirat": 3,
+        "2. felirat": 3,
+        "3. felirat": 3
+      },
+      {
+        "Cím": 0,
+        "Bevezető": 1,
+        "Felsorolás": 2,
+        "images": 3,
+        "Alakzat szövege": 5
+      },
+      {
+        "Cím": 1,
+        "images": 2
+      }
+    ],
+    "hard": [
+      {
+        "Cím": 1,
+        "Alcím": 2,
+        "images": 3,
+        "Előadói jegyzet": 6
+      },
+      {
+        "Cím": 0,
+        "Szövegtörzs": 2,
+        "images": 3,
+        "Előadói jegyzet": 5
+      },
+      {
+        "Cím": 0,
+        "images": 3,
+        "1. felirat": 4,
+        "2. felirat": 4,
+        "3. felirat": 4
+      },
+      {
+        "Cím": 0,
+        "1. felirat": 4,
+        "2. felirat": 4,
+        "3. felirat": 4,
+        "4. felirat": 4
+      },
+      {
+        "Cím": 0,
+        "1. alakzat": 3,
+        "2. alakzat": 3,
+        "3. alakzat": 3,
+        "4. alakzat": 3,
+        "images": 5,
+        "Előadói jegyzet": 6
+      },
+      {
+        "Cím": 1,
+        "Alcím": 2
+      }
+    ]
+  },
+  "notes": {
+    "easy": "Arial betűtípus; a diacímek 36 pontosak és félkövérek, ha nincs más utasítás.",
+    "hard": "A diaminta alapján: Georgia, 36 pontos, félkövér, sötétzöld címek; Arial, 24 pontos szövegtörzs. Az eltérő utasítások elsőbbséget élveznek. Diaszám a címdia és a záró dia kivételével."
+  }
+}
